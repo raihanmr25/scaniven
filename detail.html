@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Aset - Manajemen Aset</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="header">
+        <a href="dashboard.html" class="back-btn">←</a>
+        <div class="header-title">
+            <h1>Detail Aset</h1>
+            <p>Dinas Tenaga Kerja Kota Semarang</p>
+        </div>
+    </div>
+
+    <div class="detail-container">
+        <div class="detail-card">
+            <div class="detail-title">Informasi Aset</div>
+
+            <div class="detail-group"><div class="detail-label">NIBAR</div><div class="detail-value" id="nibar">-</div></div>
+            <div class="detail-group"><div class="detail-label">Kode Barang</div><div class="detail-value" id="kodeBarang">-</div></div>
+            <div class="detail-group"><div class="detail-label">Nama Barang</div><div class="detail-value" id="namaBarang">-</div></div>
+            <div class="detail-group"><div class="detail-label">Spesifikasi</div><div class="detail-value" id="spesifikasi">-</div></div>
+            <div class="detail-group"><div class="detail-label">Lokasi</div><div class="detail-value" id="lokasi">-</div></div>
+            <div class="detail-group"><div class="detail-label">Nama Pemakai</div><div class="detail-value" id="namaPemakai">-</div></div>
+            <div class="detail-group"><div class="detail-label">Status Pemakai</div><div class="detail-value" id="statusPemakai">-</div></div>
+            <div class="detail-group"><div class="detail-label">Jabatan</div><div class="detail-value" id="jabatan">-</div></div>
+            <div class="detail-group"><div class="detail-label">Nomor Identitas</div><div class="detail-value" id="nomorIdentitas">-</div></div>
+            <div class="detail-group"><div class="detail-label">Alamat Pemakai</div><div class="detail-value" id="alamatPemakai">-</div></div>
+            <div class="detail-group"><div class="detail-label">No. BAST</div><div class="detail-value" id="noBast">-</div></div>
+            <div class="detail-group"><div class="detail-label">Tanggal BAST</div><div class="detail-value" id="tanggalBast">-</div></div>
+            <div class="detail-group"><div class="detail-label">Nama Dokumen</div><div class="detail-value" id="namaDokumen">-</div></div>
+            <div class="detail-group"><div class="detail-label">No. Dokumen</div><div class="detail-value" id="noDokumen">-</div></div>
+            <div class="detail-group"><div class="detail-label">Tgl. Dokumen</div><div class="detail-value" id="tglDokumen">-</div></div>
+            <div class="detail-group"><div class="detail-label">Keterangan</div><div class="detail-value" id="keterangan">-</div></div>
+            <div class="detail-group"><div class="detail-label">No Simda</div><div class="detail-value" id="noSimda">-</div></div>
+            <div class="detail-group"><div class="detail-label">New</div><div class="detail-value" id="new">-</div></div>
+            <div class="detail-group"><div class="detail-label">Nomor Mesin</div><div class="detail-value" id="nomorMesin">-</div></div>
+            <div class="detail-group"><div class="detail-label">Tahun</div><div class="detail-value" id="tahun">-</div></div>
+        </div>
+    </div>
+
+    <div class="detail-actions">
+        <button class="btn-outline" onclick="goToScannerPage()">
+            📷 Pindai Lagi
+        </button>
+        <button class="btn-edit" onclick="toggleEdit()">
+            ✏️ <span id="editBtnText">Edit Aset</span>
+        </button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

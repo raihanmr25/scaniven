@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Manajemen Aset</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="images/pngwing.com.png" alt="Logo Kota Semarang">
+            </div>
+            <div class="header-title">
+                <h1>Scaniven</h1>
+                <p>Dinas Tenaga Kerja Kota Semarang</p>
+            </div>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Log Out</button>
+    </div>
+
+    <div class="container">
+        <div class="welcome-card">
+            <div class="welcome-title">Selamat Datang,</div>
+            <div class="welcome-subtitle">admin@semarang.go.id!</div>
+        </div>
+
+        <div class="scan-card">
+            <div class="scan-header">
+                <span class="scan-title">📷 Scan barcode atau masukkan nomor secara manual</span>
+            </div>
+            <button class="btn-scan" onclick="goToScannerPage()">
+                <span style="font-size: 14px; opacity: 0.9;">Scan dengan kamera</span>
+            </button>
+
+            <div class="divider">ATAU</div>
+
+            <div class="manual-input">
+                <div class="form-group">
+                    <label class="form-label">Nomor Barcode</label>
+                    <input type="text" class="form-input" id="manualBarcode" placeholder="Ketik nomor barcode (contoh: 1234567)">
+                </div>
+                <button class="btn-search" onclick="searchByBarcode()">
+                    🔍 Cari Aset
+                </button>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <div class="info-header">
+                <div class="info-title">ℹ️ Tentang Aplikasi</div>
+            </div>
+            <div class="info-text">
+                Aplikasi ini memudahkan pengelolaan dan pemantauan aset milik Dinas Tenaga Kerja Kota Semarang. Gunakan fitur pemindaian barcode untuk mengakses informasi detail setiap aset.
+            </div>
+        </div>
+
+        <div class="guide-steps">
+            <div class="guide-title">📖 Panduan Singkat</div>
+            <div class="step">1. Masukkan nomor barcode di kolom pencarian atau klik "Scan dengan kamera".</div>
+            <div class="step">2. Jika menggunakan kamera, izinkan akses kamera saat diminta.</div>
+            <div class="step">3. Arahkan kamera ke barcode atau ketik nomor secara manual.</div>
+            <div class="step">4. Detail aset akan ditampilkan setelah scan berhasil.</div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
